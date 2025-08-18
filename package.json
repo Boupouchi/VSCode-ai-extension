@@ -22,6 +22,10 @@
       {
         "command": "aiAssistant.explainCode",
         "title": "AI Assistant: Explain Selected Code"
+      },
+      {
+        "command": "aiAssistant.analyzeProject",
+        "title": "AI Assistant: Analyze Project Files"
       }
     ],
       "configuration": {
@@ -30,7 +34,7 @@
               "aiAssistant.groqApiKey": {
                   "type": "string",
                   "default": "",
-                  "description": "Your Groq API key for accessing Qwen model"
+                  "description": "Your Groq API key for accessing Qwen model (set this in VS Code settings)"
               },
               "aiAssistant.enableCompletions": {
                   "type": "boolean",
@@ -59,6 +63,11 @@
               "command": "aiAssistant.openChat",
               "key": "ctrl+shift+a",
               "mac": "cmd+shift+a"
+          },
+          {
+              "command": "aiAssistant.analyzeProject",
+              "key": "ctrl+shift+p",
+              "mac": "cmd+shift+p"
           }
       ]
   },
@@ -80,5 +89,8 @@
     "typescript": "^5.8.3",
     "@vscode/test-cli": "^0.0.11",
     "@vscode/test-electron": "^2.5.2"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.30.0"
   }
 }
